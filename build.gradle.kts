@@ -147,19 +147,6 @@ publishing {
             artifactId = "hyrhythm"
         }
     }
-    repositories {
-        val token = providers.environmentVariable("GITHUB_TOKEN")
-        if (token.isPresent) {
-            maven {
-                name = "GitHubPackages"
-                url = uri("https://maven.pkg.github.com/TavallStudios/HyRhythm")
-                credentials {
-                    username = providers.environmentVariable("GITHUB_ACTOR").orNull
-                    password = token.get()
-                }
-            }
-        }
-    }
 }
 
 project(":hytale-server-patch") {
