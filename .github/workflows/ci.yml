@@ -24,4 +24,4 @@ jobs:
         with:
           gradle-version: wrapper
       - name: Verify
-        run: ./gradlew --no-daemon clean check publishToMavenLocal stageDistribution :hytale-server-patch:patchedServerJar
+        run: ./gradlew --no-daemon clean check stageDistribution :hytale-server-patch:patchedServerJar
